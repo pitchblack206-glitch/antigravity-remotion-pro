@@ -1,0 +1,3 @@
+@echo off
+echo [AntiGravity] Starting Remotion Pro Dashboard...
+npm.cmd run dev

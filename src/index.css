@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Colors */
+  --color-brand-primary: #6366f1;
+  --color-brand-secondary: #a855f7;
+  --color-brand-background: #0f172a;
+  --color-brand-surface: #1e293b;
+  --color-brand-text: #f8fafc;
+  
+  /* 8px Grid System */
+  --spacing-1: 0.5rem;   /* 8px */
+  --spacing-2: 1rem;     /* 16px */
+  --spacing-3: 1.5rem;   /* 24px */
+  --spacing-4: 2rem;     /* 32px */
+  --spacing-5: 2.5rem;   /* 40px */
+  --spacing-6: 3rem;     /* 48px */
+}
+
+@layer base {
+  body {
+    @apply bg-brand-background text-brand-text font-sans;
+    margin: 0;
+    padding: 0;
+  }
+}
